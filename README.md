@@ -1,7 +1,7 @@
 # Radar Earn
 
-Tautan pendek resmi Radar Earn: https://thejabrics.github.io/radar-earn/
+Halaman peluang earn modal $0: https://thejabrics.github.io/radar-earn/
 
-32 peluang earn modal $0: 13 jalur lokal Rupiah dan 19 jalur global USD/USDC. Gratis, tanpa deposit, tanpa janji penghasilan.
-
-Halaman ini statis, tanpa JavaScript, tanpa pelacakan, dan hanya berisi satu tautan ke aplikasi Radar Earn.
+- Diperbarui 31 Desember 2026 oleh Fari (pengelolaan dialihkan dari Alya).
+- Isi: peluang gratis terverifikasi (tanpa deposit/kartu/KYC), tenggat, dan panduan anti-scam.
+- Tanpa janji penghasilan; hadiah hanya dihitung bila benar-benar masuk.
